@@ -1,0 +1,147 @@
+.evaluation-dashboard {
+  padding: 25px;
+  min-height: 600px;
+  background: #0b0f12;
+  color: #f8fafc;
+}
+
+.dashboard-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.dashboard-heading p {
+  color: #94a3b8;
+}
+
+.dashboard-heading button,
+.evaluation-dashboard button {
+  padding: 10px 16px;
+  background: #2563eb;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  cursor: pointer;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.dashboard-card {
+  background: #17212b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.dashboard-card p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.dashboard-card h2 {
+  font-size: 26px;
+  color: #60a5fa;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-section {
+  margin-top: 25px;
+  padding: 20px;
+  background: #17212b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+}
+
+.claim-bar {
+  width: 100%;
+  height: 15px;
+  background: #991b1b;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.claim-supported {
+  height: 100%;
+  background: #16a34a;
+}
+
+.claim-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.history-list {
+  display: grid;
+  gap: 12px;
+}
+
+.history-card {
+  padding: 15px;
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.history-card h4 {
+  color: #93c5fd;
+}
+
+.history-card p {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.history-card summary {
+  cursor: pointer;
+  color: #60a5fa;
+}
+
+.history-claim {
+  padding: 10px;
+  margin-top: 10px;
+  background: #1e293b;
+  border-radius: 6px;
+}
+
+.history-claim strong {
+  color: #facc15;
+}
+
+.history-claim small {
+  color: #94a3b8;
+}
+
+.dashboard-error {
+  color: #f87171;
+}
+
+.dashboard-note {
+  margin-top: 20px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}
